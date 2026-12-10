@@ -1,0 +1,6 @@
+veri_turkiye.json
+veri.json
+ilce_listesi.json
+*.tmp
+__pycache__/
+*.zip
