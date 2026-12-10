@@ -1,0 +1,13 @@
+TÜRKİYE FIRSAT SİSTEMİ
+
+1) Zip'i bir klasöre çıkar (sağ tık > Tümünü ayıkla).
+2) baslat.bat dosyasına çift tıkla. Siyah pencere açılır (kapatma) ve tarayıcıda sistem açılır.
+3) Üstte il ve ilçe seç (ikisi de isteğe bağlı) ve "Tara"ya bas.
+   - İl boş = tüm Türkiye (81 il, çok uzun sürer; Durdur'a basıp sonra devam edebilirsin).
+   - İl seçili, ilçe boş = o ilin tüm ilçeleri.
+   - İl ve ilçe seçili = sadece o ilçe.
+4) "Taranmış ilçeleri atla" açıkken kaldığın yerden devam edersin.
+5) "Web sitelerini kontrol et" kapalıyken çok hızlı tarar, ama sadece sitesi olmayanları bulur.
+
+Gerekli: Python 3 (python.org, kurulumda "Add Python to PATH" işaretli olsun).
+Veriler veri_turkiye.json dosyasına kaydedilir. Kapatmak için siyah pencereyi kapat.
